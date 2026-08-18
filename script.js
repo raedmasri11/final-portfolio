@@ -65,6 +65,18 @@ const videos = [
     videoUrl: "https://youtu.be/yzAc5S0jFM0",
     thumbnail: "assets/thumbs/ali.png"
   },
+   {
+    title: "Engaging Podcast Short-Form Edit",
+    year: "2025",
+    category: "Podcast Short-Form",
+    description:
+      "A podcast clip transformed into a fast-paced short-form video using strong visual hooks, engaging captions, dynamic cuts, and supporting visuals designed to hold attention throughout the clip.",
+    tags: ["Podcast Editing", "Short-Form", "Captions", "Retention Editing"],
+    role: "Editing, captions, visual hooks, pacing, sound design",
+    deliverable: "Vertical short-form podcast clip",
+    videoUrl: "https://youtube.com/shorts/ToH13u74m5c?feature=share",
+    thumbnail: "assets/thumbs/paul.png"
+  },
   {
     title: "Business Creator Style Edit",
     year: "2025",
@@ -100,6 +112,18 @@ const videos = [
     deliverable: "Vertical short-form educational reel.",
     videoUrl: "https://youtube.com/shorts/6A_yA-L0hLk?feature=share",
     thumbnail: "assets/thumbs/joseph2.png"
+  },
+  {
+    title: "Alex Hormozi Sales Technique",
+    year: "2025",
+    category: "Short-Form Business Reel",
+    description:
+      "A short-form business edit featuring Joseph breaking down an Alex Hormozi sales technique, using Apple-inspired motion graphics, clean typography, and dynamic visual transitions to keep the explanation engaging and easy to follow.",
+    tags: ["Sales Content", "Apple Style", "Motion Graphics", "Short-Form"],
+    role: "Editing, Apple-style animations, motion graphics, pacing, sound design",
+    deliverable: "Vertical short-form educational reel",
+    videoUrl: "https://youtube.com/shorts/8mq9RNZU5tw?feature=share",
+    thumbnail: "assets/thumbs/hormozi.png"
   }
 ];
 
