@@ -78,6 +78,18 @@ const videos = [
     thumbnail: "assets/thumbs/paul.png"
   },
   {
+  title: "Jake Trinder VSL Editing Test",
+  year: "2026",
+  category: "VSL Business Content",
+  description:
+    "A VSL editing test created for Jake Trinder, built around clean pacing, strong visual storytelling, motion graphics, b-roll, and retention-focused editing to keep the sales message clear and engaging.",
+  tags: ["VSL Editing", "Business Content", "Retention Editing", "Motion Graphics"],
+  role: "Editing, pacing, motion graphics, b-roll, sound design",
+  deliverable: "Long-form VSL editing test",
+  videoUrl: "https://youtu.be/DBBstNLWZSo",
+  thumbnail: "assets/thumbs/jake-trinder-vsl.png"
+  },
+  {
     title: "Business Creator Style Edit",
     year: "2025",
     category: "Creator Business Content",
